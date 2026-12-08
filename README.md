@@ -45,38 +45,35 @@ I enjoy turning ideas into functional systems, experimenting with emerging techn
 
 ### Programming Languages
 
-
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts" alt="Programming Languages" />
+</p>
 
 ### AI, Machine Learning & Deep Learning
 
-
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and Machine Learning Tools" />
+</p>
 
 ### LLMs & AI Frameworks
 
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</p>
 
 ### Backend & Frontend Development
 
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,html,css,react" alt="Backend and Frontend Technologies" />
+</p>
 
 ### Databases, Infrastructure & Development Tools
 
-
-
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,docker,git,github,linux,vscode,visualstudio" alt="Databases and Development Tools" />
+</p>
 
 ---
 
@@ -96,7 +93,10 @@ My approach to AI development focuses on:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Mahdi2001sha&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Mahdi2001sha\&show_icons=true\&theme=transparent\&hide_border=true\&include_all_commits=true)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mahdi2001sha&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahdi2001sha\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Most used programming languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mahdi2001sha&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahdi2001sha&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
 
 ---
 
@@ -104,8 +104,20 @@ My approach to AI development focuses on:
 
 I'm always interested in connecting with developers, AI engineers, researchers, and people working on innovative technologies.
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/mahdi-shafizadeh/](https://www.linkedin.com/in/mahdi-shafizadeh/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:mahdi1380shafizadeh\@outlook.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=microsoftoutlook\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://github.com/Mahdi2001sha](https://github.com/Mahdi2001sha)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/mahdi-shafizadeh/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mahdi1380shafizadeh@outlook.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Mahdi2001sha">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">   \<i>Building intelligent systems. Exploring new possibilities. Engineering the future with AI.\</i> \</p>
+<p align="center">
+  <i>Building intelligent systems. Exploring new possibilities. Engineering the future with AI.</i>
+</p>
